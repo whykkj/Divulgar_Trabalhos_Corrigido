@@ -5,6 +5,7 @@ const Usuario = require('../models/Usuario');
 const crypto = require('crypto');
 const { promisify } = require('util');
 const scryptAsync = promisify(crypto.scrypt);
+const emailValido = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 async function gerarHashSenha(senha) {
     const salt = crypto.randomBytes(16).toString('hex');
@@ -24,19 +25,19 @@ async function verificarSenha(senha, armazenada) {
 // CADASTRO
 router.post('/', async (req, res) => {
     try {
-        const { nome, email, senha, tipo } = req.body;
+        const { nome, email, senha, tipo = 'cliente' } = req.body || {};
 
-        if (!nome || !email || !senha) {
-            return res.status(400).json({
-                erro: 'Nome, e-mail e senha são obrigatórios.'
-            });
+        if (typeof nome !== 'string' || !nome.trim() || nome.trim().length > 255) {
+            return res.status(400).json({ erro: 'Informe um nome com até 255 caracteres.' });
         }
-
-        if (String(senha).length < 6) {
+        if (typeof email !== 'string' || email.trim().length > 255 || !emailValido.test(email.trim())) {
+            return res.status(400).json({ erro: 'Informe um e-mail válido, como nome@exemplo.com.' });
+        }
+        if (typeof senha !== 'string' || senha.length < 6) {
             return res.status(400).json({ erro: 'A senha deve ter pelo menos 6 caracteres.' });
         }
 
-        if (!['cliente', 'empreendedor'].includes(tipo || 'cliente')) {
+        if (!['cliente', 'empreendedor'].includes(tipo)) {
             return res.status(400).json({ erro: 'Tipo de conta inválido.' });
         }
 
@@ -58,7 +59,7 @@ router.post('/', async (req, res) => {
             nome: nome.trim(),
             email: emailNormalizado,
             senha: await gerarHashSenha(String(senha)),
-            tipo: tipo || 'cliente'
+            tipo
         });
 
         return res.status(201).json({
@@ -72,6 +73,9 @@ router.post('/', async (req, res) => {
         });
 
     } catch (erro) {
+        if (erro.name === 'SequelizeUniqueConstraintError') {
+            return res.status(409).json({ erro: 'Este e-mail já está cadastrado.' });
+        }
         console.error('Erro ao cadastrar usuário:', erro);
 
         return res.status(500).json({
@@ -84,9 +88,9 @@ router.post('/', async (req, res) => {
 // LOGIN
 router.post('/login', async (req, res) => {
     try {
-        const { email, senha } = req.body;
+        const { email, senha } = req.body || {};
 
-        if (!email || !senha) {
+        if (typeof email !== 'string' || !email.trim() || typeof senha !== 'string' || !senha) {
             return res.status(400).json({
                 erro: 'E-mail e senha são obrigatórios.'
             });

@@ -15,6 +15,10 @@ const Profissional = sequelize.define('Profissional', {
         unique: true
     },
 
+    duplicado_de: {
+        type: DataTypes.INTEGER
+    },
+
     nome: {
         type: DataTypes.STRING,
         allowNull: false
@@ -33,6 +37,22 @@ const Profissional = sequelize.define('Profissional', {
     descricao: {
         type: DataTypes.TEXT,
         allowNull: true
+    },
+
+    imagem: {
+        type: DataTypes.STRING
+    },
+
+    referencia_mapa: {
+        type: DataTypes.STRING
+    },
+
+    servicos: {
+        type: DataTypes.TEXT
+    },
+
+    disponibilidade: {
+        type: DataTypes.STRING
     },
 
     telefone: {
@@ -91,5 +111,10 @@ const Profissional = sequelize.define('Profissional', {
     createdAt: 'criado_em',
     updatedAt: 'atualizado_em'
 });
+
+Profissional.buscarPrincipal = async function (id) {
+    const perfil = await Profissional.findByPk(id);
+    return perfil?.duplicado_de ? Profissional.findByPk(perfil.duplicado_de) : perfil;
+};
 
 module.exports = Profissional;

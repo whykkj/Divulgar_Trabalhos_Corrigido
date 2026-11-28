@@ -17,8 +17,12 @@ router.get('/:cep', async (req, res) => {
         }
 
         const resposta = await fetch(
-            `https://viacep.com.br/ws/${cepLimpo}/json/`
+            `https://viacep.com.br/ws/${cepLimpo}/json/`,
+            { signal: AbortSignal.timeout(6000) }
         );
+        if (!resposta.ok) {
+            return res.status(502).json({ erro: 'O serviço de CEP está indisponível. Tente novamente.' });
+        }
 
         const dados = await resposta.json();
 
@@ -33,8 +37,8 @@ router.get('/:cep', async (req, res) => {
     } catch (erro) {
         console.error('Erro ao consultar CEP:', erro);
 
-        res.status(500).json({
-            erro: 'Erro ao consultar o CEP'
+        res.status(502).json({
+            erro: 'O serviço de CEP está indisponível. Tente novamente.'
         });
     }
 });

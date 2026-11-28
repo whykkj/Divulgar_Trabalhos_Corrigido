@@ -1,0 +1,72 @@
+[
+  {
+    "arquivo": "AgendamentoView-C-dmg7vO.js",
+    "bytes": 6624,
+    "gzip": 2666
+  },
+  {
+    "arquivo": "CadastroClienteView-CpF3VvIw.js",
+    "bytes": 9508,
+    "gzip": 3180
+  },
+  {
+    "arquivo": "CadastroEmpreendedorView-C18WYa1Z.js",
+    "bytes": 9474,
+    "gzip": 3205
+  },
+  {
+    "arquivo": "CadastroView-DDhQvHvC.js",
+    "bytes": 3751,
+    "gzip": 1323
+  },
+  {
+    "arquivo": "CartaoProfissional-CKsW-Bln.js",
+    "bytes": 2177,
+    "gzip": 1052
+  },
+  {
+    "arquivo": "CategoriaView-BYjU8JCs.js",
+    "bytes": 4405,
+    "gzip": 2010
+  },
+  {
+    "arquivo": "formulario-HghrGWEn.js",
+    "bytes": 361,
+    "gzip": 268
+  },
+  {
+    "arquivo": "index-C8ROVEZH.js",
+    "bytes": 42555,
+    "gzip": 16445
+  },
+  {
+    "arquivo": "InicioView-BbilHrqI.js",
+    "bytes": 28932,
+    "gzip": 7423
+  },
+  {
+    "arquivo": "LoginView-wb3tywXP.js",
+    "bytes": 5981,
+    "gzip": 2502
+  },
+  {
+    "arquivo": "PerfilEmpreendedorView-BDNfidBC.js",
+    "bytes": 13778,
+    "gzip": 4248
+  },
+  {
+    "arquivo": "ProfissionalView-CbaNu-W2.js",
+    "bytes": 8532,
+    "gzip": 3217
+  },
+  {
+    "arquivo": "retratos-5vICAV-T.js",
+    "bytes": 1346,
+    "gzip": 456
+  },
+  {
+    "arquivo": "runtime-core.esm-bundler-B2bPvv-g.js",
+    "bytes": 57009,
+    "gzip": 22181
+  }
+]

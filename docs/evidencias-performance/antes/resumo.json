@@ -1,0 +1,486 @@
+[
+  {
+    "tela": "inicio",
+    "rota": "/",
+    "dispositivo": "mobile",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 0.94,
+      "accessibility": 0.94,
+      "best-practices": 1,
+      "seo": 0.91
+    },
+    "lcpMs": 2458.3818,
+    "cls": 0.02883907393664953,
+    "jsBytes": 185505,
+    "scripts": [
+      "/assets/index-DmpiUv5Q.js"
+    ],
+    "bytesApi": 5667,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "inicio",
+    "rota": "/",
+    "dispositivo": "mobile",
+    "repeticao": 2,
+    "pontuacoes": {
+      "performance": 0.95,
+      "accessibility": 0.94,
+      "best-practices": 1,
+      "seo": 0.91
+    },
+    "lcpMs": 2408.5562,
+    "cls": 0.02883907393664953,
+    "jsBytes": 185505,
+    "scripts": [
+      "/assets/index-DmpiUv5Q.js"
+    ],
+    "bytesApi": 5667,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "inicio",
+    "rota": "/",
+    "dispositivo": "mobile",
+    "repeticao": 3,
+    "pontuacoes": {
+      "performance": 0.94,
+      "accessibility": 0.94,
+      "best-practices": 1,
+      "seo": 0.91
+    },
+    "lcpMs": 2440.47625,
+    "cls": 0.02883907393664953,
+    "jsBytes": 185505,
+    "scripts": [
+      "/assets/index-DmpiUv5Q.js"
+    ],
+    "bytesApi": 5667,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "categoria",
+    "rota": "/construcao",
+    "dispositivo": "mobile",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 0.96,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.91
+    },
+    "lcpMs": 2627.0137999999997,
+    "cls": 0.006480908422456128,
+    "jsBytes": 185505,
+    "scripts": [
+      "/assets/index-DmpiUv5Q.js"
+    ],
+    "bytesApi": 2277,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "login",
+    "rota": "/login",
+    "dispositivo": "mobile",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.9
+    },
+    "lcpMs": 1497.0982500000002,
+    "cls": 0.01071681840465104,
+    "jsBytes": 185505,
+    "scripts": [
+      "/assets/index-DmpiUv5Q.js"
+    ],
+    "bytesApi": 0,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "cadastro",
+    "rota": "/cadastro",
+    "dispositivo": "mobile",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 0.95,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.9
+    },
+    "lcpMs": 2381.10415,
+    "cls": 0.01699656602056132,
+    "jsBytes": 185505,
+    "scripts": [
+      "/assets/index-DmpiUv5Q.js"
+    ],
+    "bytesApi": 0,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "cliente",
+    "rota": "/cadastro/cliente",
+    "dispositivo": "mobile",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 0.95,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.9
+    },
+    "lcpMs": 2420.47415,
+    "cls": 0.001027595192693425,
+    "jsBytes": 185505,
+    "scripts": [
+      "/assets/index-DmpiUv5Q.js"
+    ],
+    "bytesApi": 0,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "empreendedor",
+    "rota": "/cadastro/empreendedor",
+    "dispositivo": "mobile",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 0.95,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.9
+    },
+    "lcpMs": 2411.9652,
+    "cls": 0.002564841353322912,
+    "jsBytes": 185505,
+    "scripts": [
+      "/assets/index-DmpiUv5Q.js"
+    ],
+    "bytesApi": 0,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "publicar",
+    "rota": "/cadastro/empreendedor/perfil",
+    "dispositivo": "mobile",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 0.94,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.9
+    },
+    "lcpMs": 2402.66,
+    "cls": 0.001680055734018461,
+    "jsBytes": 185505,
+    "scripts": [
+      "/assets/index-DmpiUv5Q.js"
+    ],
+    "bytesApi": 0,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "profissional",
+    "rota": "/profissional/1",
+    "dispositivo": "mobile",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 0.96,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.91
+    },
+    "lcpMs": 2692.3657000000003,
+    "cls": 0.0001261195872072437,
+    "jsBytes": 185505,
+    "scripts": [
+      "/assets/index-DmpiUv5Q.js"
+    ],
+    "bytesApi": 936,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "agendamento",
+    "rota": "/agendamento/1",
+    "dispositivo": "mobile",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 0.97,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.9
+    },
+    "lcpMs": 2465.6240500000004,
+    "cls": 0.0004529044550018407,
+    "jsBytes": 185505,
+    "scripts": [
+      "/assets/index-DmpiUv5Q.js"
+    ],
+    "bytesApi": 936,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "inicio",
+    "rota": "/",
+    "dispositivo": "desktop",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.91
+    },
+    "lcpMs": 628.7794000000001,
+    "cls": 0.001846293223447979,
+    "jsBytes": 185505,
+    "scripts": [
+      "/assets/index-DmpiUv5Q.js"
+    ],
+    "bytesApi": 5667,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "inicio",
+    "rota": "/",
+    "dispositivo": "desktop",
+    "repeticao": 2,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.91
+    },
+    "lcpMs": 620.412,
+    "cls": 0.001846293223447979,
+    "jsBytes": 185505,
+    "scripts": [
+      "/assets/index-DmpiUv5Q.js"
+    ],
+    "bytesApi": 5667,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "inicio",
+    "rota": "/",
+    "dispositivo": "desktop",
+    "repeticao": 3,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.91
+    },
+    "lcpMs": 572.69345,
+    "cls": 0.001846293223447979,
+    "jsBytes": 185505,
+    "scripts": [
+      "/assets/index-DmpiUv5Q.js"
+    ],
+    "bytesApi": 5667,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "categoria",
+    "rota": "/construcao",
+    "dispositivo": "desktop",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.91
+    },
+    "lcpMs": 711.7202,
+    "cls": 0.0001934276770860695,
+    "jsBytes": 185505,
+    "scripts": [
+      "/assets/index-DmpiUv5Q.js"
+    ],
+    "bytesApi": 2277,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "login",
+    "rota": "/login",
+    "dispositivo": "desktop",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.9
+    },
+    "lcpMs": 560.6767,
+    "cls": 0.0003219931121034352,
+    "jsBytes": 185505,
+    "scripts": [
+      "/assets/index-DmpiUv5Q.js"
+    ],
+    "bytesApi": 0,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "cadastro",
+    "rota": "/cadastro",
+    "dispositivo": "desktop",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.9
+    },
+    "lcpMs": 587.2853499999999,
+    "cls": 0.0003442270087266147,
+    "jsBytes": 185505,
+    "scripts": [
+      "/assets/index-DmpiUv5Q.js"
+    ],
+    "bytesApi": 0,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "cliente",
+    "rota": "/cadastro/cliente",
+    "dispositivo": "desktop",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.9
+    },
+    "lcpMs": 573.61475,
+    "cls": 0.0001745038102324282,
+    "jsBytes": 185505,
+    "scripts": [
+      "/assets/index-DmpiUv5Q.js"
+    ],
+    "bytesApi": 0,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "empreendedor",
+    "rota": "/cadastro/empreendedor",
+    "dispositivo": "desktop",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.9
+    },
+    "lcpMs": 556.32025,
+    "cls": 0.0004359667966738923,
+    "jsBytes": 185505,
+    "scripts": [
+      "/assets/index-DmpiUv5Q.js"
+    ],
+    "bytesApi": 0,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "publicar",
+    "rota": "/cadastro/empreendedor/perfil",
+    "dispositivo": "desktop",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.9
+    },
+    "lcpMs": 578.8881,
+    "cls": 0.0002855523762581019,
+    "jsBytes": 185505,
+    "scripts": [
+      "/assets/index-DmpiUv5Q.js"
+    ],
+    "bytesApi": 0,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "profissional",
+    "rota": "/profissional/1",
+    "dispositivo": "desktop",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 0.99,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.91
+    },
+    "lcpMs": 631.9846,
+    "cls": 0.000332324255211705,
+    "jsBytes": 185505,
+    "scripts": [
+      "/assets/index-DmpiUv5Q.js"
+    ],
+    "bytesApi": 936,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "agendamento",
+    "rota": "/agendamento/1",
+    "dispositivo": "desktop",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.9
+    },
+    "lcpMs": 585.5386000000001,
+    "cls": 0.0001010403715378105,
+    "jsBytes": 185505,
+    "scripts": [
+      "/assets/index-DmpiUv5Q.js"
+    ],
+    "bytesApi": 936,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  }
+]

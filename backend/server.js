@@ -1,8 +1,8 @@
-require('dotenv').config();
-
 const sequelize = require('./database/database');
+const { DataTypes } = require('sequelize');
 const Profissional = require('./models/profissional');
 const Agendamento = require('./models/agendamento');
+const prepararProfissionaisDemonstracao = require('./database/prepararProfissionaisDemonstracao');
 
 Agendamento.belongsTo(Profissional, {
     foreignKey: 'profissional_id',
@@ -15,9 +15,19 @@ Profissional.hasMany(Agendamento, {
 });
 
 const express = require('express');
+const compression = require('compression');
 const cors = require('cors');
+const fs = require('node:fs');
 const path = require('path');
+const tls = require('node:tls');
 
+// Mantém os certificados do Node e inclui as autoridades confiáveis do sistema.
+if (tls.getCACertificates && tls.setDefaultCACertificates) {
+    tls.setDefaultCACertificates([
+        ...tls.getCACertificates('default'),
+        ...tls.getCACertificates('system')
+    ]);
+}
 
 const geocodificacaoRoutes =
     require('./routes/geocodificacaoRoutes');
@@ -33,7 +43,8 @@ const usuariosRoutes = require('./routes/usuariosRoutes');
 
 const app = express();
 
-app.use(cors());
+app.use(cors({ exposedHeaders: ['X-Total-Count'] }));
+app.use(compression());
 app.use(express.json());
 
 
@@ -67,7 +78,11 @@ app.get('/api/health', (req, res) => {
     res.json({ status: 'ok', mensagem: 'API funcionando.' });
 });
 
-app.get('/', (req, res) => {
+const dist = path.join(__dirname, '..', 'divulgar-trabalhos', 'dist');
+const paginaInicial = path.join(dist, 'index.html');
+
+app.get('/', (req, res, next) => {
+    if (fs.existsSync(paginaInicial)) return next();
 
     res.json({
         mensagem: 'API funcionando!'
@@ -89,21 +104,62 @@ app.get('/teste-localizacao', (req, res) => {
 
 });
 
+app.use('/api', (_req, res) => res.status(404).json({ erro: 'Recurso da API não encontrado.' }));
+app.use('/assets', express.static(path.join(dist, 'assets'), { maxAge: '1y', immutable: true }));
+app.use(express.static(dist));
+app.get('/{*rota}', (req, res, next) => {
+    if (!fs.existsSync(paginaInicial) || path.extname(req.path)) return next();
+    res.sendFile(paginaInicial);
+});
 
-const PORT =
-    process.env.PORT || 3000;
+app.use((erro, _req, res, next) => {
+    if (erro.type === 'entity.parse.failed') {
+        return res.status(400).json({ erro: 'Envie um JSON válido.' });
+    }
+    next(erro);
+});
+
+const PORT = Number(process.env.PORT || 3000);
 
 async function iniciarServidor() {
     try {
         await sequelize.authenticate();
         await sequelize.sync();
-        console.log('Banco MySQL conectado!');
+        const banco = sequelize.getQueryInterface();
+        const colunas = await banco.describeTable('profissionais');
+        if (!colunas.usuario_id) {
+            await banco.addColumn('profissionais', 'usuario_id', { type: DataTypes.INTEGER });
+        }
+        const indices = await banco.showIndex('profissionais');
+        if (!indices.some(indice => indice.unique && indice.fields.length === 1 &&
+            indice.fields[0].attribute === 'usuario_id')) {
+            await banco.addIndex('profissionais', ['usuario_id'], { unique: true });
+        }
+        if (!colunas.servicos) await banco.addColumn('profissionais', 'servicos', { type: DataTypes.TEXT });
+        if (!colunas.disponibilidade) {
+            await banco.addColumn('profissionais', 'disponibilidade', { type: DataTypes.STRING });
+        }
+        if (!colunas.imagem) await banco.addColumn('profissionais', 'imagem', { type: DataTypes.STRING });
+        if (!colunas.referencia_mapa) {
+            await banco.addColumn('profissionais', 'referencia_mapa', { type: DataTypes.STRING });
+        }
+        if (!colunas.duplicado_de) {
+            await banco.addColumn('profissionais', 'duplicado_de', { type: DataTypes.INTEGER });
+        }
+        if (sequelize.getDialect() === 'sqlite') {
+            await prepararProfissionaisDemonstracao();
+        }
+        console.log(`Banco ${sequelize.getDialect()} conectado!`);
 
-        app.listen(PORT, () => {
-            console.log(`API rodando em http://localhost:${PORT}`);
+        const servidor = app.listen(PORT, process.env.HOST || '127.0.0.1', () => {
+            console.log(`API rodando em http://127.0.0.1:${servidor.address().port}`);
+        });
+        servidor.on('error', (erro) => {
+            console.error(`Não foi possível abrir a porta ${PORT}: ${erro.message}`);
+            process.exitCode = 1;
         });
     } catch (erro) {
-        console.error('Não foi possível iniciar: verifique a conexão e as tabelas do MySQL.', erro);
+        console.error('Não foi possível iniciar a API. Verifique a configuração do banco.', erro);
         process.exit(1);
     }
 }

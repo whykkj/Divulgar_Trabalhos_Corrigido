@@ -61,6 +61,7 @@ router.get('/', async (req, res) => {
 
         // Consulta o Nominatim
         const resposta = await fetch(url, {
+            signal: AbortSignal.timeout(6000),
 
             headers: {
 
@@ -79,7 +80,7 @@ router.get('/', async (req, res) => {
         if (!resposta.ok) {
 
             return res.status(502).json({
-                erro: 'Erro ao consultar o serviço de geocodificação'
+                erro: 'O serviço de localização está indisponível. Tente novamente ou publique sem coordenadas.'
             });
 
         }
@@ -126,8 +127,8 @@ router.get('/', async (req, res) => {
         );
 
 
-        res.status(500).json({
-            erro: 'Erro interno ao buscar coordenadas'
+        res.status(502).json({
+            erro: 'O serviço de localização está indisponível. Tente novamente ou publique sem coordenadas.'
         });
 
     }

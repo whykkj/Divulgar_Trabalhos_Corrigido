@@ -24,7 +24,8 @@ router.get('/:cep', async (req, res) => {
         // ==========================================
 
         const respostaViaCep = await fetch(
-            `https://viacep.com.br/ws/${cepLimpo}/json/`
+            `https://viacep.com.br/ws/${cepLimpo}/json/`,
+            { signal: AbortSignal.timeout(6000) }
         );
 
         if (!respostaViaCep.ok) {
@@ -74,6 +75,7 @@ router.get('/:cep', async (req, res) => {
         const respostaGeo = await fetch(
             urlNominatim,
             {
+                signal: AbortSignal.timeout(6000),
                 headers: {
                     'User-Agent': 'DivulgarTrabalhos/1.0',
                     'Accept-Language': 'pt-BR'
@@ -151,8 +153,8 @@ router.get('/:cep', async (req, res) => {
             erro
         );
 
-        res.status(500).json({
-            erro: 'Erro interno ao buscar endereço'
+        res.status(502).json({
+            erro: 'O serviço de endereços está indisponível. Tente novamente.'
         });
     }
 });

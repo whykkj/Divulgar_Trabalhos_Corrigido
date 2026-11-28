@@ -26,7 +26,7 @@ router.post('/', async (req, res) => {
             data_hora_inicio,
             data_hora_fim,
             observacao
-        } = req.body;
+        } = req.body || {};
 
 
         // ------------------------------
@@ -48,7 +48,7 @@ router.post('/', async (req, res) => {
 
 
         const profissional =
-            await Profissional.findByPk(profissional_id);
+            await Profissional.buscarPrincipal(profissional_id);
 
         const cliente = await Usuario.findByPk(cliente_id);
 
@@ -116,7 +116,7 @@ router.post('/', async (req, res) => {
 
         const agendamentosAtivos = await Agendamento.findAll({
             where: {
-                profissional_id,
+                profissional_id: profissional.id,
                 status: { [Op.in]: ['pendente', 'confirmado'] }
             },
             attributes: ['id', 'data_hora_inicio', 'data_hora_fim']
@@ -149,7 +149,7 @@ router.post('/', async (req, res) => {
             await Agendamento.create({
 
                 cliente_id,
-                profissional_id,
+                profissional_id: profissional.id,
                 data_hora_inicio: inicio,
                 data_hora_fim: fim,
                 observacao,
@@ -206,11 +206,12 @@ router.get('/profissional/:id', async (req, res) => {
         }
 
 
+        const profissional = await Profissional.buscarPrincipal(profissional_id);
         const agendamentos =
             await Agendamento.findAll({
 
                 where: {
-                    profissional_id
+                    profissional_id: profissional?.id ?? profissional_id
                 },
 
                 order: [
@@ -256,6 +257,7 @@ router.get('/cliente/:id', async (req, res) => {
     include: [
         {
             model: Profissional,
+            as: 'profissional',
             attributes: ['id', 'nome', 'profissao', 'categoria']
         }
     ],

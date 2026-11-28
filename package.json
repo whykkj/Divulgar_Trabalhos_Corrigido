@@ -1,0 +1,25 @@
+{
+  "name": "divulgar-trabalhos-projeto",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "start": "npm run build && npm run dev:api",
+    "postinstall": "npm ci --prefix backend --no-audit --no-fund && npm ci --prefix divulgar-trabalhos --no-audit --no-fund",
+    "dev:api": "npm --prefix backend run start",
+    "dev": "npm --prefix divulgar-trabalhos run dev",
+    "build": "npm --prefix divulgar-trabalhos run build",
+    "preview": "npm --prefix divulgar-trabalhos run preview",
+    "test": "npm --prefix divulgar-trabalhos test",
+    "test:coverage": "npm --prefix divulgar-trabalhos run test:coverage",
+    "test:e2e": "npm --prefix divulgar-trabalhos run test:e2e",
+    "qa:manual": "npm --prefix divulgar-trabalhos run qa:manual",
+    "audit:performance": "npm --prefix divulgar-trabalhos run audit:performance --",
+    "lint": "npm --prefix divulgar-trabalhos run lint",
+    "format": "npm --prefix divulgar-trabalhos run format",
+    "format:check": "npm --prefix divulgar-trabalhos run format:check",
+    "typecheck": "npm --prefix divulgar-trabalhos run typecheck"
+  }
+}

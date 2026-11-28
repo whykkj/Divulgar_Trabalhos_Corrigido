@@ -1,0 +1,42 @@
+name: Qualidade do front-end
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  qualidade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            backend/package-lock.json
+            divulgar-trabalhos/package-lock.json
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run format:check
+      - run: npm run typecheck
+      - run: npm run test:coverage
+      - name: Instalar Chromium e Firefox
+        working-directory: divulgar-trabalhos
+        run: npx playwright install --with-deps chromium firefox
+      - run: npm run test:e2e
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with:
+          name: relatorios-frontend
+          path: |
+            divulgar-trabalhos/coverage/
+            divulgar-trabalhos/playwright-report/
+            divulgar-trabalhos/test-results/
+          if-no-files-found: ignore

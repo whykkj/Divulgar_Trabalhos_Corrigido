@@ -1,0 +1,558 @@
+[
+  {
+    "tela": "inicio",
+    "rota": "/",
+    "dispositivo": "mobile",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 0.94,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "lcpMs": 1538.1915,
+    "cls": 0.0002034249962305536,
+    "jsBytes": 51290,
+    "scripts": [
+      "/assets/index-C8ROVEZH.js",
+      "/assets/runtime-core.esm-bundler-B2bPvv-g.js",
+      "/assets/InicioView-BbilHrqI.js",
+      "/assets/CartaoProfissional-CKsW-Bln.js",
+      "/assets/retratos-5vICAV-T.js"
+    ],
+    "bytesApi": 1041,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "inicio",
+    "rota": "/",
+    "dispositivo": "mobile",
+    "repeticao": 2,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 0.94,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "lcpMs": 1529.5821999999998,
+    "cls": 0.0002034249962305536,
+    "jsBytes": 51290,
+    "scripts": [
+      "/assets/index-C8ROVEZH.js",
+      "/assets/runtime-core.esm-bundler-B2bPvv-g.js",
+      "/assets/InicioView-BbilHrqI.js",
+      "/assets/CartaoProfissional-CKsW-Bln.js",
+      "/assets/retratos-5vICAV-T.js"
+    ],
+    "bytesApi": 1041,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "inicio",
+    "rota": "/",
+    "dispositivo": "mobile",
+    "repeticao": 3,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 0.94,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "lcpMs": 1516.96835,
+    "cls": 0.0002034249962305536,
+    "jsBytes": 51290,
+    "scripts": [
+      "/assets/index-C8ROVEZH.js",
+      "/assets/runtime-core.esm-bundler-B2bPvv-g.js",
+      "/assets/InicioView-BbilHrqI.js",
+      "/assets/CartaoProfissional-CKsW-Bln.js",
+      "/assets/retratos-5vICAV-T.js"
+    ],
+    "bytesApi": 1041,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "categoria",
+    "rota": "/construcao",
+    "dispositivo": "mobile",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "lcpMs": 1743.9135999999999,
+    "cls": 0,
+    "jsBytes": 45654,
+    "scripts": [
+      "/assets/index-C8ROVEZH.js",
+      "/assets/runtime-core.esm-bundler-B2bPvv-g.js",
+      "/assets/CategoriaView-BYjU8JCs.js",
+      "/assets/CartaoProfissional-CKsW-Bln.js",
+      "/assets/retratos-5vICAV-T.js"
+    ],
+    "bytesApi": 1194,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "login",
+    "rota": "/login",
+    "dispositivo": "mobile",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "lcpMs": 911.7491,
+    "cls": 0.008846169277103537,
+    "jsBytes": 44515,
+    "scripts": [
+      "/assets/index-C8ROVEZH.js",
+      "/assets/runtime-core.esm-bundler-B2bPvv-g.js",
+      "/assets/LoginView-wb3tywXP.js",
+      "/assets/formulario-HghrGWEn.js"
+    ],
+    "bytesApi": 0,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "cadastro",
+    "rota": "/cadastro",
+    "dispositivo": "mobile",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "lcpMs": 1466.41075,
+    "cls": 0.01580317489710117,
+    "jsBytes": 42504,
+    "scripts": [
+      "/assets/index-C8ROVEZH.js",
+      "/assets/runtime-core.esm-bundler-B2bPvv-g.js",
+      "/assets/CadastroView-DDhQvHvC.js"
+    ],
+    "bytesApi": 0,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "cliente",
+    "rota": "/cadastro/cliente",
+    "dispositivo": "mobile",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "lcpMs": 1322.50225,
+    "cls": 0.0004018779353860345,
+    "jsBytes": 45132,
+    "scripts": [
+      "/assets/index-C8ROVEZH.js",
+      "/assets/runtime-core.esm-bundler-B2bPvv-g.js",
+      "/assets/CadastroClienteView-CpF3VvIw.js",
+      "/assets/formulario-HghrGWEn.js"
+    ],
+    "bytesApi": 0,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "empreendedor",
+    "rota": "/cadastro/empreendedor",
+    "dispositivo": "mobile",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "lcpMs": 1470.9611499999999,
+    "cls": 0.0005541421440631015,
+    "jsBytes": 45163,
+    "scripts": [
+      "/assets/index-C8ROVEZH.js",
+      "/assets/runtime-core.esm-bundler-B2bPvv-g.js",
+      "/assets/CadastroEmpreendedorView-C18WYa1Z.js",
+      "/assets/formulario-HghrGWEn.js"
+    ],
+    "bytesApi": 0,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "publicar",
+    "rota": "/cadastro/empreendedor/perfil",
+    "dispositivo": "mobile",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "lcpMs": 1508.4167000000002,
+    "cls": 0.0003016352176561255,
+    "jsBytes": 46241,
+    "scripts": [
+      "/assets/index-C8ROVEZH.js",
+      "/assets/runtime-core.esm-bundler-B2bPvv-g.js",
+      "/assets/PerfilEmpreendedorView-BDNfidBC.js",
+      "/assets/formulario-HghrGWEn.js"
+    ],
+    "bytesApi": 0,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "profissional",
+    "rota": "/profissional/1",
+    "dispositivo": "mobile",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "lcpMs": 1739.29655,
+    "cls": 0,
+    "jsBytes": 45391,
+    "scripts": [
+      "/assets/index-C8ROVEZH.js",
+      "/assets/runtime-core.esm-bundler-B2bPvv-g.js",
+      "/assets/ProfissionalView-CbaNu-W2.js",
+      "/assets/retratos-5vICAV-T.js"
+    ],
+    "bytesApi": 1041,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "agendamento",
+    "rota": "/agendamento/1",
+    "dispositivo": "mobile",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "lcpMs": 1551.707,
+    "cls": 0,
+    "jsBytes": 44691,
+    "scripts": [
+      "/assets/index-C8ROVEZH.js",
+      "/assets/runtime-core.esm-bundler-B2bPvv-g.js",
+      "/assets/AgendamentoView-C-dmg7vO.js",
+      "/assets/formulario-HghrGWEn.js"
+    ],
+    "bytesApi": 1041,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "inicio",
+    "rota": "/",
+    "dispositivo": "desktop",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "lcpMs": 400.5547,
+    "cls": 0.0006941889292102299,
+    "jsBytes": 51290,
+    "scripts": [
+      "/assets/index-C8ROVEZH.js",
+      "/assets/runtime-core.esm-bundler-B2bPvv-g.js",
+      "/assets/InicioView-BbilHrqI.js",
+      "/assets/CartaoProfissional-CKsW-Bln.js",
+      "/assets/retratos-5vICAV-T.js"
+    ],
+    "bytesApi": 1041,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "inicio",
+    "rota": "/",
+    "dispositivo": "desktop",
+    "repeticao": 2,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "lcpMs": 378.62635,
+    "cls": 0.0006941889292102299,
+    "jsBytes": 51290,
+    "scripts": [
+      "/assets/index-C8ROVEZH.js",
+      "/assets/runtime-core.esm-bundler-B2bPvv-g.js",
+      "/assets/InicioView-BbilHrqI.js",
+      "/assets/CartaoProfissional-CKsW-Bln.js",
+      "/assets/retratos-5vICAV-T.js"
+    ],
+    "bytesApi": 1041,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "inicio",
+    "rota": "/",
+    "dispositivo": "desktop",
+    "repeticao": 3,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "lcpMs": 379.7915,
+    "cls": 0.0006941889292102299,
+    "jsBytes": 51290,
+    "scripts": [
+      "/assets/index-C8ROVEZH.js",
+      "/assets/runtime-core.esm-bundler-B2bPvv-g.js",
+      "/assets/InicioView-BbilHrqI.js",
+      "/assets/CartaoProfissional-CKsW-Bln.js",
+      "/assets/retratos-5vICAV-T.js"
+    ],
+    "bytesApi": 1041,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "categoria",
+    "rota": "/construcao",
+    "dispositivo": "desktop",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "lcpMs": 446.69557499999996,
+    "cls": 0,
+    "jsBytes": 45654,
+    "scripts": [
+      "/assets/index-C8ROVEZH.js",
+      "/assets/runtime-core.esm-bundler-B2bPvv-g.js",
+      "/assets/CategoriaView-BYjU8JCs.js",
+      "/assets/CartaoProfissional-CKsW-Bln.js",
+      "/assets/retratos-5vICAV-T.js"
+    ],
+    "bytesApi": 1194,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "login",
+    "rota": "/login",
+    "dispositivo": "desktop",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "lcpMs": 311.8604,
+    "cls": 0.00006790707176837988,
+    "jsBytes": 44515,
+    "scripts": [
+      "/assets/index-C8ROVEZH.js",
+      "/assets/runtime-core.esm-bundler-B2bPvv-g.js",
+      "/assets/LoginView-wb3tywXP.js",
+      "/assets/formulario-HghrGWEn.js"
+    ],
+    "bytesApi": 0,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "cadastro",
+    "rota": "/cadastro",
+    "dispositivo": "desktop",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "lcpMs": 384.37469999999996,
+    "cls": 0.0001315285439103406,
+    "jsBytes": 42504,
+    "scripts": [
+      "/assets/index-C8ROVEZH.js",
+      "/assets/runtime-core.esm-bundler-B2bPvv-g.js",
+      "/assets/CadastroView-DDhQvHvC.js"
+    ],
+    "bytesApi": 0,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "cliente",
+    "rota": "/cadastro/cliente",
+    "dispositivo": "desktop",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "lcpMs": 364.16465,
+    "cls": 0.00006814164878171948,
+    "jsBytes": 45132,
+    "scripts": [
+      "/assets/index-C8ROVEZH.js",
+      "/assets/runtime-core.esm-bundler-B2bPvv-g.js",
+      "/assets/CadastroClienteView-CpF3VvIw.js",
+      "/assets/formulario-HghrGWEn.js"
+    ],
+    "bytesApi": 0,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "empreendedor",
+    "rota": "/cadastro/empreendedor",
+    "dispositivo": "desktop",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "lcpMs": 375.43989999999997,
+    "cls": 0.00009413975493220135,
+    "jsBytes": 45163,
+    "scripts": [
+      "/assets/index-C8ROVEZH.js",
+      "/assets/runtime-core.esm-bundler-B2bPvv-g.js",
+      "/assets/CadastroEmpreendedorView-C18WYa1Z.js",
+      "/assets/formulario-HghrGWEn.js"
+    ],
+    "bytesApi": 0,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "publicar",
+    "rota": "/cadastro/empreendedor/perfil",
+    "dispositivo": "desktop",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "lcpMs": 369.7602,
+    "cls": 0.00005120478286913054,
+    "jsBytes": 46241,
+    "scripts": [
+      "/assets/index-C8ROVEZH.js",
+      "/assets/runtime-core.esm-bundler-B2bPvv-g.js",
+      "/assets/PerfilEmpreendedorView-BDNfidBC.js",
+      "/assets/formulario-HghrGWEn.js"
+    ],
+    "bytesApi": 0,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "profissional",
+    "rota": "/profissional/1",
+    "dispositivo": "desktop",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "lcpMs": 449.7522,
+    "cls": 0.000332324255211705,
+    "jsBytes": 45391,
+    "scripts": [
+      "/assets/index-C8ROVEZH.js",
+      "/assets/runtime-core.esm-bundler-B2bPvv-g.js",
+      "/assets/ProfissionalView-CbaNu-W2.js",
+      "/assets/retratos-5vICAV-T.js"
+    ],
+    "bytesApi": 1041,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  },
+  {
+    "tela": "agendamento",
+    "rota": "/agendamento/1",
+    "dispositivo": "desktop",
+    "repeticao": 1,
+    "pontuacoes": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "lcpMs": 388.026,
+    "cls": 0,
+    "jsBytes": 44691,
+    "scripts": [
+      "/assets/index-C8ROVEZH.js",
+      "/assets/runtime-core.esm-bundler-B2bPvv-g.js",
+      "/assets/AgendamentoView-C-dmg7vO.js",
+      "/assets/formulario-HghrGWEn.js"
+    ],
+    "bytesApi": 1041,
+    "lighthouse": "13.6.0",
+    "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "avisos": []
+  }
+]
